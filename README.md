@@ -2,6 +2,10 @@
 
 A standalone microcomputer firmware for the **STM32 Nucleo-F401RE** (`84 MHz` ARM Cortex-M4, `512 KB` Flash, `96 KB` SRAM) featuring passive 3-bit 8-color VGA output, USB keyboard/mouse host support, FAT32 SD card storage, and pure bare-metal (zero-HAL) environmental sensors + 1.3" SH1106 OLED telemetry.
 
+## Demo Video
+
+- **[Watch Hardware Demo Video (Google Drive)](https://docs.google.com/videos/d/1TQ4MAh0bKznyuIXt-mR0IOjxEHsRCIPLP_MASj7XlgA/play?usp=sharing)**
+
 ---
 
 ## External Libraries Fetched from GitHub (USB & SD Card)

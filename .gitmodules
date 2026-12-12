@@ -1,0 +1,6 @@
+[submodule "Middlewares/Third_Party/tinyusb"]
+	path = Middlewares/Third_Party/tinyusb
+	url = https://github.com/hathach/tinyusb.git
+[submodule "Middlewares/Third_Party/FatFs"]
+	path = Middlewares/Third_Party/FatFs
+	url = https://github.com/STMicroelectronics/stm32-mw-fatfs.git
